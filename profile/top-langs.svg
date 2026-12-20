@@ -125,8 +125,8 @@
       <g class="stagger" style="animation-delay: 100ms">
         <path
           data-testid="lang-pie"
-          size="47.32018579350197"
-          d="M 150 100 L 240 100 A 90 90 0 0 1 61.27278579465522 115.08248850020652 Z"
+          size="47.25438389473566"
+          d="M 150 100 L 240 100 A 90 90 0 0 1 61.33590182854098 115.44919724263616 Z"
           fill="#3178c6"
         />
       </g>
@@ -134,8 +134,8 @@
       <g class="stagger" style="animation-delay: 200ms">
         <path
           data-testid="lang-pie"
-          size="12.284061253573066"
-          d="M 150 100 L 61.27278579465522 115.08248850020652 A 90 90 0 0 1 75.89569265864182 48.92601803797232 Z"
+          size="12.406036161845226"
+          d="M 150 100 L 61.33590182854098 115.44919724263616 A 90 90 0 0 1 76.0764171285696 48.66478893146769 Z"
           fill="#f1e05a"
         />
       </g>
@@ -143,8 +143,8 @@
       <g class="stagger" style="animation-delay: 300ms">
         <path
           data-testid="lang-pie"
-          size="12.190003589354188"
-          d="M 150 100 L 75.89569265864182 48.92601803797232 A 90 90 0 0 1 131.99424599234166 11.819543987254775 Z"
+          size="12.173052570065128"
+          d="M 150 100 L 76.0764171285696 48.66478893146769 A 90 90 0 0 1 132.2116115115836 11.775438595676903 Z"
           fill="#41b883"
         />
       </g>
@@ -152,8 +152,8 @@
       <g class="stagger" style="animation-delay: 400ms">
         <path
           data-testid="lang-pie"
-          size="12.17010221959503"
-          d="M 150 100 L 131.99424599234166 11.819543987254775 A 90 90 0 0 1 198.05409123254864 23.902665514396034 Z"
+          size="12.153178874498204"
+          d="M 150 100 L 132.2116115115836 11.775438595676903 A 90 90 0 0 1 198.16066135967128 23.97006709591895 Z"
           fill="#b07219"
         />
       </g>
@@ -161,8 +161,8 @@
       <g class="stagger" style="animation-delay: 500ms">
         <path
           data-testid="lang-pie"
-          size="7.053495592675822"
-          d="M 150 100 L 198.05409123254864 23.902665514396034 A 90 90 0 0 1 226.04354681932705 51.86083728255324 Z"
+          size="7.043687232984183"
+          d="M 150 100 L 198.16066135967128 23.97006709591895 A 90 90 0 0 1 226.08130242473464 51.92053014689051 Z"
           fill="#e34c26"
         />
       </g>
@@ -170,8 +170,8 @@
       <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-pie"
-          size="5.038659595362507"
-          d="M 150 100 L 226.04354681932705 51.86083728255324 A 90 90 0 0 1 237.25140260787924 77.92755693273253 Z"
+          size="5.031653000543569"
+          d="M 150 100 L 226.08130242473464 51.92053014689051 A 90 90 0 0 1 237.25900249873274 77.95762075169397 Z"
           fill="#663399"
         />
       </g>
@@ -179,8 +179,8 @@
       <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-pie"
-          size="1.9712425206980169"
-          d="M 150 100 L 237.25140260787924 77.92755693273253 A 90 90 0 0 1 239.30985538902823 88.8757143873925 Z"
+          size="1.968501375484495"
+          d="M 150 100 L 237.25900249873274 77.95762075169397 A 90 90 0 0 1 239.31177099114075 88.89110435614627 Z"
           fill="#f34b7d"
         />
       </g>
@@ -188,8 +188,8 @@
       <g class="stagger" style="animation-delay: 800ms">
         <path
           data-testid="lang-pie"
-          size="1.2743391975246487"
-          d="M 150 100 L 239.30985538902823 88.8757143873925 A 90 90 0 0 1 239.91348293159666 96.05467528466009 Z"
+          size="1.2725671432213248"
+          d="M 150 100 L 239.31177099114075 88.89110435614627 A 90 90 0 0 1 239.91372334147337 96.06015801421107 Z"
           fill="#4F5D95"
         />
       </g>
@@ -197,8 +197,8 @@
       <g class="stagger" style="animation-delay: 900ms">
         <path
           data-testid="lang-pie"
-          size="0.3576915832605788"
-          d="M 150 100 L 239.91348293159666 96.05467528466009 A 90 90 0 0 1 239.97943768737198 98.07625535365459 Z"
+          size="0.3571941890733712"
+          d="M 150 100 L 239.91372334147337 96.06015801421107 A 90 90 0 0 1 239.97949483199642 98.07893004324984 Z"
           fill="#c6538c"
         />
       </g>
@@ -206,8 +206,8 @@
       <g class="stagger" style="animation-delay: 1000ms">
         <path
           data-testid="lang-pie"
-          size="0.24207410180261393"
-          d="M 150 100 L 239.97943768737198 98.07625535365459 A 90 90 0 0 1 239.99828879014035 99.4450091473757 Z"
+          size="0.2417374814940997"
+          d="M 150 100 L 239.97949483199642 98.07893004324984 A 90 90 0 0 1 239.99829354592106 99.44578088969538 Z"
           fill="#555555"
         />
       </g>
@@ -215,8 +215,8 @@
       <g class="stagger" style="animation-delay: 1100ms">
         <path
           data-testid="lang-pie"
-          size="0.07753241968671927"
-          d="M 150 100 L 239.99828879014035 99.4450091473757 A 90 90 0 0 1 239.99992452240377 99.88344116668874 Z"
+          size="0.07742460564614057"
+          d="M 150 100 L 239.99829354592106 99.44578088969538 A 90 90 0 0 1 239.99992473217114 99.88360324948991 Z"
           fill="#701516"
         />
       </g>
@@ -224,8 +224,8 @@
       <g class="stagger" style="animation-delay: 1200ms">
         <path
           data-testid="lang-pie"
-          size="0.020612132964842097"
-          d="M 150 100 L 239.99992452240377 99.88344116668874 A 90 90 0 0 1 240 99.99999999999997 Z"
+          size="0.020583470408599633"
+          d="M 150 100 L 239.99992473217114 99.88360324948991 A 90 90 0 0 1 240 99.9999999999999 Z"
           fill="#3572A5"
         />
       </g>
@@ -238,42 +238,42 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 47.32%
+        TypeScript 47.25%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 12.28%
+        JavaScript 12.41%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#41b883" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue 12.19%
+        Vue 12.17%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#b07219" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Java 12.17%
+        Java 12.15%
       </text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        HTML 7.05%
+        HTML 7.04%
       </text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms">
       <circle cx="5" cy="6" r="5" fill="#663399" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 5.04%
+        CSS 5.03%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
